@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --color-background: #faf9f7;
+  --color-surface: #ffffff;
+  --color-surface-low: #f4f3f1;
+  --color-surface-container: #efeeec;
+  --color-surface-high: #e9e8e6;
+  --color-surface-highest: #e3e2e0;
+  --color-foreground: #1a1c1b;
+  --color-foreground-muted: #42474b;
+  --color-outline: #72787c;
+  --color-outline-soft: #c2c7cc;
+  --color-primary: #012535;
+  --color-primary-container: #1b3b4b;
+  --color-primary-soft: #abcbdf;
+  --color-secondary: #a04100;
+  --color-secondary-container: #fc7728;
+  --color-secondary-soft: #ffdbcb;
+  --color-tertiary: #172333;
+  --color-tertiary-container: #2d384a;
+  --color-success: #2f6f44;
+  --color-success-soft: #d9f2df;
+  --color-warning: #a04100;
+  --color-warning-soft: #ffdbcb;
+  --color-danger: #ba1a1a;
+  --color-danger-soft: #ffdad6;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-background);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-inter), Arial, Helvetica, sans-serif;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--color-foreground-muted);
+}
+
+table {
+  font-variant-numeric: tabular-nums;
+}
